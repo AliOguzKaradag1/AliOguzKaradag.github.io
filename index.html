@@ -4,9 +4,16 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Arı Bilgi Öğretmen Fan Sayfası</title>
+    <title>Bootstrap demo</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+
+    <link rel="stylesheet" href="site.css">
 </head>
 
 <body>
@@ -14,10 +21,336 @@
         integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
         crossorigin="anonymous"></script>
 
-    <header class="text-center">
-        <h1 class="display-1">Arı Bilgi Öğretmen Fan Sayfası</h1>
-        <p class="lead">Resmi geçerliliği olmayan eğitim amaçlı bir içerik alanıdır.</p>
+    <header class="p-3 text-bg-dark bg-gradient text-center">
+        <div class="row">
+            <div class="col-auto">
+                <img src="Logo_white.png" id="biglogo" alt="logo">
+            </div>
+            <div class="col">
+                <p class="lead">
+                <h1>Ali Oğuz Karadağ Portifilo</h1>
+                <p class="lead"></p>
+                </p>
+            </div>
+        </div>
+
     </header>
+
+
+    <nav class="navbar navbar-expand-lg bg-light bg-gradient shadow mb-5">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="Logo.png" id="logo" alt="logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Projects</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Blog Articles
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">C#</a></li>
+                            <li><a class="dropdown-item" href="#">Cyber Security</a></li>
+                            <li><a class="dropdown-item" href="#">JavaScript</a></li>
+                            <!-- <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li> -->
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true">Contact</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+
+    <main class="container mb-5">
+        <section class="row g-3 pb-4 border-bottom mb-4">
+            <div class="col-lg-6">
+                <h2 class="display-2">Hello, I am Ali Oğuz Karadağ.</h2>
+                <p class="lead">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta fuga, excepturi sed, aperiam officiis
+                    perspiciatis pariatur incidunt assumenda expedita temporibus voluptate debitis, id unde provident?
+                    Nisi id dignissimos ipsa aliquam?
+                </p>
+                <nav class="nav justify-content-md-start justify-content-center">
+                    <a class="nav-link link-secondary p-1" href="#">
+                        <i class="fa-brands fa-github fa-2x"></i>
+                    </a>
+                    <a class="nav-link link-secondary p-1" href="#">
+                        <i class="fa-brands fa-linkedin-in fa-2x"></i>
+                    </a>
+                    <a class="nav-link link-secondary p-1" href="#">
+                        <i class="fa-brands fa-upwork fa-2x"></i>
+                    </a>
+                    <a class="nav-link link-secondary p-1" href="#">
+                        <i class="fa-solid fa-envelope fa-2x"></i>
+                    </a>
+                </nav>
+            </div>
+            <div class="col-md-6">
+                <img src="https://picsum.photos/800/450?random=1" alt="Profile" class="img-fluid w-100">
+            </div>
+        </section>
+        <section class="pb-4 border-bottom mb-4">
+            <div class="text-bg-secondary bg-gardient p-4">
+                <h2>My Upwork Connection:</h2>
+                <p class="lead">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsa facere quis repellendus
+                    reprehenderit rem pariatur. Eveniet hic ipsum sed architecto quaerat, voluptatibus quae reiciendis
+                    blanditiis odio, consequatur nostrum iure porro.</p>
+
+                <form class="row g-2">
+
+                    <div class="col-lg-3">
+                        <div class="form-floating">
+                            <input type="email" name="email" id="email" placeholder="Email Address"
+                                class="form-control">
+                            <label for="email">Email Address</label>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <div class="form-floating">
+                            <textarea name="detail" id="detail" placeholder="Project Details"
+                                class="form-control w-100"></textarea>
+                            <label for="email">Project Details</label>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-2">
+                        <button type="submit" class="btn btn-light w-100 h-100">Contact Me</button>
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <section class="pb-4 border-bottom mb-4">
+            <h2 class="text-center text-decoration-underline">Featured Articles</h2>
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="https://picsum.photos/800/450?random=2" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Article 1</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil facilis
+                                illo alias atque laudantium, delectus ipsa consequuntur sit obcaecati aperiam architecto
+                                sapiente reiciendis non in optio sed accusamus, odit quam.</p>
+                            <a href="#" class="btn btn-secondary">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="https://picsum.photos/800/450?random=3" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Article 2</h5>
+                            <p class="card-text">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio vero quaerat labore
+                                tempore nostrum necessitatibus earum nemo provident minus corporis consectetur
+                                blanditiis, accusantium atque qui sunt veniam deserunt quis laborum.
+                            </p>
+                            <a href="#" class="btn btn-secondary">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="https://picsum.photos/800/450?random=4" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Article 3</h5>
+                            <p class="card-text">
+                                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eum, possimus dolorem. Nisi
+                                dolorem laborum quos sit distinctio odit natus aliquid, nam, aut enim hic libero. Nulla
+                                quo molestias suscipit sit!
+                            </p>
+                            <a href="#" class="btn btn-secondary">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="https://picsum.photos/800/450?random=5" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Article 4</h5>
+                            <p class="card-text">
+                                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Assumenda earum quos
+                                temporibus aut recusandae cupiditate, quisquam incidunt alias iure ipsam consequuntur,
+                                architecto omnis non, mollitia deleniti ea ut suscipit asperiores.
+                            </p>
+                            <a href="#" class="btn btn-secondary">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="https://picsum.photos/800/450?random=6" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Article 5</h5>
+                            <p class="card-text">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea, at vitae repudiandae
+                                placeat error harum aliquid ducimus quam, repellat dolore molestias commodi, consectetur
+                                magnam voluptatem quod accusantium non dicta necessitatibus!
+                            </p>
+                            <a href="#" class="btn btn-secondary">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="https://picsum.photos/800/450?random=7" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Article 6</h5>
+                            <p class="card-text">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit assumenda consectetur nam
+                                officia obcaecati, blanditiis in dignissimos. Eum consequuntur excepturi molestiae
+                                labore, veniam at nesciunt! Tempore, aliquam. Ad, numquam libero.
+                            </p>
+                            <a href="#" class="btn btn-secondary">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="https://picsum.photos/800/450?random=8" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Article 7</h5>
+                            <p class="card-text">
+                                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Porro vel, sequi, dolorem
+                                dolor earum quia totam laudantium veritatis sapiente numquam esse non assumenda nam
+                                doloribus quod praesentium soluta sint amet?
+                            </p>
+                            <a href="#" class="btn btn-secondary">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="https://picsum.photos/800/450?random=9" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Article 8</h5>
+                            <p class="card-text">
+                                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deleniti iste tempore, qui
+                                quod excepturi dicta maxime odit natus quaerat vel in labore aliquid ratione, reiciendis
+                                rem repellat accusamus, quisquam quibusdam?
+                            </p>
+                            <a href="#" class="btn btn-secondary">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pb-4 mb-4 border-bottom">
+            <h2 class="text-center text-decoration-underline">Latest Projects</h2>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card h-100 border-0 shadow rounded-0 bg-warning bg-gardient bg-opacity-50">
+                        <div class="card-header">
+                            <h4 class="card-title">Project A</h5>
+                                <p class="lead">Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere
+                                    consequatur aperiam laborum omnis! Nesciunt rem dicta et corrupti libero debitis
+                                    quibusdam provident exercitationem deleniti voluptate. Obcaecati quisquam voluptatem
+                                    quibusdam. Commodi.</p>
+                        </div>
+                        <div class="card-body">
+                            <div class="row g-1">
+                                <div class="col-auto">
+                                    <img src="https://picsum.photos/150/200?random=1" alt="project-a"
+                                        class="img-fluid w-100">
+                                </div>
+                                <div class="col">
+                                    <h5>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit nisi sint at
+                                        blanditiis. Odio a cumque eaque nobis quis ab alias illum autem beatae, possimus
+                                        blanditiis dicta, incidunt quasi nostrum!</h5>
+                                    <p class="lead">Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia
+                                        alias voluptas veritatis odit porro fuga ex ratione eaque numquam distinctio.
+                                        Possimus praesentium ullam iusto, ab magni ex dolorum mollitia asperiores!</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer text-end">
+                            <button class="btn btn-danger btn-sm">
+                                <i class="fa-brands fa-github-alt"></i>
+                                GitHub Repository
+                            </button>
+                            <button class="btn btn-danger btn-sm">
+                                <i class="fa-solid fa-globe"></i>
+                                Demo
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="card h-100 border-0 shadow rounded-0 bg-primary bg-gardient bg-opacity-50">
+                        <div class="card-header">
+                            <h4 class="card-title">Project B</h5>
+                                <p class="lead">Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere
+                                    consequatur aperiam laborum omnis! Nesciunt rem dicta et corrupti libero debitis
+                                    quibusdam provident exercitationem deleniti voluptate. Obcaecati quisquam voluptatem
+                                    quibusdam. Commodi.</p>
+                        </div>
+                        <div class="card-body">
+                            <div class="row g-1">
+                                <div class="col-auto">
+                                    <img src="https://picsum.photos/150/200?random=2" alt="project-b"
+                                        class="img-fluid w-100">
+                                </div>
+                                <div class="col">
+                                    <h5>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit nisi sint at
+                                        blanditiis. Odio a cumque eaque nobis quis ab alias illum autem beatae, possimus
+                                        blanditiis dicta, incidunt quasi nostrum!</h5>
+                                    <p class="lead">Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia
+                                        alias voluptas veritatis odit porro fuga ex ratione eaque numquam distinctio.
+                                        Possimus praesentium ullam iusto, ab magni ex dolorum mollitia asperiores!</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer text-end">
+                            <button class="btn btn-danger btn-sm">
+                                <i class="fa-brands fa-github-alt"></i>
+                                GitHub Repository
+                            </button>
+                            <button class="btn btn-danger btn-sm">
+                                <i class="fa-solid fa-globe"></i>
+                                Demo
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+        </section>
+
+    </main>
+
+
+
+    <footer class="text-bg-dark bg-opacity-75">
+        <h6 class="text-light text-center">&copy;, Ali Oğuz Karadağ</h6>
+    </footer>
 </body>
 
 </html>
